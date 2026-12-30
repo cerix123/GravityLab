@@ -57,3 +57,4 @@ Projekt łączy programowanie w Pythonie, projektowanie aplikacji internetowych 
 - [Część 10 - edytor własnych układów i przykładowe eksperymenty](opisy/czesc_10.md)
 - [Część 11 - analiza danych i eksport CSV](opisy/czesc_11.md)
 - [Część 12 – dokumentacja i przygotowanie publikacji](opisy/czesc_12.md)
+

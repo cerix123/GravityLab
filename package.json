@@ -1,0 +1,23 @@
+{
+  "name": "gravitylab",
+  "version": "1.0.0",
+  "description": "GravityLab orbital simulator",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "build": "vite build",
+    "test": "node --test tests/camera.test.mjs tests/editor.test.mjs tests/series.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  },
+  "private": true,
+  "type": "module"
+}

@@ -1,0 +1,9 @@
+.venv/
+.mpl/
+__pycache__/
+*.png
+.env
+node_modules/
+backend/data/
+frontend/generated/
+!docs/images/*.png

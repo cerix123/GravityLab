@@ -1,0 +1,76 @@
+{
+  "title": "Przelot gwiazdy",
+  "description": "Obca gwiazda zaburza orbity dwóch planet. Obserwuj też ruch samego Słońca.",
+  "dt": 10519.2,
+  "steps": 3000,
+  "bodies": [
+    {
+      "name": "Słońce",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        0.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0
+      ],
+      "kind": "star",
+      "color": "#FFBF53"
+    },
+    {
+      "name": "I",
+      "mass": 5.9722e+24,
+      "radius": 6371000,
+      "position": [
+        149597870700.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        29785.142169221024,
+        0
+      ],
+      "kind": "planet",
+      "color": "#38BDF8"
+    },
+    {
+      "name": "II",
+      "mass": 5.9722e+24,
+      "radius": 6371000,
+      "position": [
+        -299195741400.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        -21061.27600646158,
+        0
+      ],
+      "kind": "planet",
+      "color": "#34D399"
+    },
+    {
+      "name": "Gość",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        -897587224200.0,
+        598391482800.0,
+        0
+      ],
+      "velocity": [
+        60000.0,
+        0.0,
+        0
+      ],
+      "kind": "star",
+      "color": "#FFBF53"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Gwiazdy podwójne",
+  "description": "Równe masy kreślą okręgi o tym samym promieniu.",
+  "dt": 7468.632,
+  "steps": 3000,
+  "bodies": [
+    {
+      "name": "A",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        -74798935350.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        -21061.27600646158,
+        0
+      ],
+      "kind": "star",
+      "color": "#FFBF53"
+    },
+    {
+      "name": "B",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        74798935350.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        21061.27600646158,
+        0
+      ],
+      "kind": "star",
+      "color": "#FF7885"
+    }
+  ]
+}

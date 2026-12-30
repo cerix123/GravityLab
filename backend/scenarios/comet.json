@@ -1,0 +1,42 @@
+{
+  "title": "Kometa",
+  "description": "Orbita komety jest nachylona o 35° do płaszczyzny XY. Obróć kamerę i porównaj prędkość w pobliżu Słońca i daleko od niego.",
+  "dt": 20790.394476777008,
+  "steps": 6000,
+  "bodies": [
+    {
+      "name": "Słońce",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        0.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0
+      ],
+      "kind": "star",
+      "color": "#FFBF53"
+    },
+    {
+      "name": "Kometa",
+      "mass": 100000000000000.0,
+      "radius": 3000,
+      "position": [
+        74798935350.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        46293.01292168606,
+        32414.716614204077
+      ],
+      "kind": "comet",
+      "color": "#38BDF8"
+    }
+  ]
+}

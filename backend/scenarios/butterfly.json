@@ -1,0 +1,60 @@
+{
+  "title": "Efekt motyla",
+  "description": "Obręcze pokazują układ odniesienia. Pierwszą gwiazdę przesunięto o 0,00001 AU.",
+  "dt": 9208.03941078428,
+  "steps": 12000,
+  "bodies": [
+    {
+      "name": "A",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        149597870700.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        -0.0,
+        22631.81392238022,
+        0
+      ],
+      "kind": "star",
+      "color": "#38BDF8"
+    },
+    {
+      "name": "B",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        -74798935350.0,
+        129555556378.25974,
+        0
+      ],
+      "velocity": [
+        -19599.72579050361,
+        -11315.90696119011,
+        0
+      ],
+      "kind": "star",
+      "color": "#FFBF53"
+    },
+    {
+      "name": "C",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        -74798935350.0,
+        -129555556378.25974,
+        0
+      ],
+      "velocity": [
+        19599.72579050361,
+        -11315.90696119011,
+        0
+      ],
+      "kind": "star",
+      "color": "#CF9AFF"
+    }
+  ],
+  "offset": 1495978.7070000002
+}

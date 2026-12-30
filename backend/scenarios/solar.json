@@ -1,0 +1,161 @@
+{
+  "title": "Układ Słoneczny",
+  "description": "Osiem planet na początkowo kołowych orbitach. Fazy umowne. Porównaj skalę schematyczną i liniową.",
+  "dt": 5259.6,
+  "steps": 12000,
+  "bodies": [
+    {
+      "name": "Słońce",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        0.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0
+      ],
+      "kind": "star",
+      "color": "#FFBF53"
+    },
+    {
+      "name": "Merkury",
+      "mass": 3.301e+23,
+      "radius": 2440000,
+      "position": [
+        57894375960.9,
+        0.0,
+        0
+      ],
+      "velocity": [
+        -0.0,
+        47878.90736889078,
+        0
+      ],
+      "kind": "planet",
+      "color": "#B6A89D"
+    },
+    {
+      "name": "Wenus",
+      "mass": 4.867e+24,
+      "radius": 6052000,
+      "position": [
+        -79755958982.16049,
+        73057598114.26543,
+        0
+      ],
+      "velocity": [
+        -23660.98067746547,
+        -25830.361976013926,
+        0
+      ],
+      "kind": "planet",
+      "color": "#FDD17D"
+    },
+    {
+      "name": "Ziemia",
+      "mass": 5.9722e+24,
+      "radius": 6371000,
+      "position": [
+        13089661610.955744,
+        -149024104348.54016,
+        0
+      ],
+      "velocity": [
+        29670.949055103665,
+        2606.1735751074057,
+        0
+      ],
+      "kind": "planet",
+      "color": "#38BDF8"
+    },
+    {
+      "name": "Mars",
+      "mass": 6.417e+23,
+      "radius": 3390000,
+      "position": [
+        138696285408.35474,
+        180946078251.67255,
+        0
+      ],
+      "velocity": [
+        -19148.99826294198,
+        14677.825316927203,
+        0
+      ],
+      "kind": "planet",
+      "color": "#F87171"
+    },
+    {
+      "name": "Jowisz",
+      "mass": 1.898e+27,
+      "radius": 69911000,
+      "position": [
+        -766439395580.5332,
+        -135688596185.93182,
+        0
+      ],
+      "velocity": [
+        2277.4247949495807,
+        -12864.073565397019,
+        0
+      ],
+      "kind": "planet",
+      "color": "#EFB48A"
+    },
+    {
+      "name": "Saturn",
+      "mass": 5.6829999999999994e+26,
+      "radius": 58232000,
+      "position": [
+        1204317726593.7173,
+        -765777383717.7582,
+        0
+      ],
+      "velocity": [
+        5175.070736927314,
+        8138.696124192481,
+        0
+      ],
+      "kind": "planet",
+      "color": "#FDE68A"
+    },
+    {
+      "name": "Uran",
+      "mass": 8.681e+25,
+      "radius": 25362000,
+      "position": [
+        -745879285368.631,
+        2772194062704.0664,
+        0
+      ],
+      "velocity": [
+        -6565.909796292604,
+        -1766.6065202796808,
+        0
+      ],
+      "kind": "planet",
+      "color": "#67E8F9"
+    },
+    {
+      "name": "Neptun",
+      "mass": 1.0240000000000001e+26,
+      "radius": 24622000,
+      "position": [
+        -2072320230117.4775,
+        -3992638619502.166,
+        0
+      ],
+      "velocity": [
+        4821.0907726450805,
+        -2502.3161100993507,
+        0
+      ],
+      "kind": "planet",
+      "color": "#818CF8"
+    }
+  ]
+}

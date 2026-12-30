@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>GravityLab · Symulator</title><link rel="stylesheet" href="style.css">
+<header><strong><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="11"/><ellipse cx="20" cy="20" rx="20" ry="6" transform="rotate(-35 20 20)"/><circle fill="currentColor" cx="30" cy="7" r="3"/></svg>GravityLab</strong>
+<nav><a href="#sim" data-i="orbit">Symulator</a><a href="#library" data-i="grid">Scenariusze</a><a href="#saved" data-i="folder">Moje zapisy</a></nav>
+<a class="docs" href="/docs" target="_blank" data-i="book">API ↗</a></header>
+<main>
+<section id="sim">
+<div class="heading"><div><small>LABORATORIUM ORBITALNE</small><h1 id="title">Układ Słoneczny</h1></div>
+<div class="actions"><button id="fresh">+ Nowy układ</button><button id="edit">Edytuj układ</button><button id="settings" data-i="sliders">Fizyka</button><button class="primary" id="save" data-i="save">Zapisz</button></div></div>
+<div class="layout"><div class="stage">
+<div id="sky"><canvas tabindex="0" id="space" aria-label="Mapa układu, wybierz obiekt na mapie lub z listy"></canvas>
+<div class="overlay"><span id="status" role="status">Obliczanie…</span><div class="views"><button id="flat" aria-pressed="false">2D</button><button id="depth" aria-pressed="true">3D</button></div><button id="labels" title="Etykiety" aria-label="Etykiety" aria-pressed="true" data-i="tag"></button></div>
+<div class="zoom"><button id="plus" aria-label="Przybliż" data-i="plus"></button><button id="minus" aria-label="Oddal" data-i="minus"></button><button id="fit" aria-label="Pokaż cały układ" data-i="fit"></button></div>
+<button id="projection" hidden></button><span id="scale"></span></div>
+<div class="controls"><button id="reset" data-i="reset" aria-label="Od początku"></button><button id="play" class="primary" aria-label="Odtwórz"></button><button id="step" data-i="step" aria-label="Następna klatka"></button>
+<div class="time"><output id="time"></output><input type="range" min="0" max="600" value="0" id="slider" aria-label="Czas"></div>
+<select id="speed" aria-label="Tempo"><option>0.25×</option><option selected>1×</option><option>2×</option><option>5×</option></select></div></div>
+<aside><div class="row"><small>INSPEKTOR</small><span id="count"></span></div>
+<div class="planet"><canvas id="portrait" width="200" height="200"></canvas><div><h2 id="name"></h2><span id="kind"></span></div></div>
+<div id="cinema"><button id="closeup" aria-pressed="false">Zbliżenie</button><button id="tour" aria-pressed="false">Autoobrót</button></div><button id="track" aria-pressed="false">Śledź obiekt</button><select id="objects" aria-label="Wybierz ciało"></select>
+<dl><dt>Masa</dt><dd id="mass"></dd><dt>Promień</dt><dd id="radius"></dd><dt>Wysokość Z</dt><dd id="heightZ"></dd><dt>Prędkość</dt><dd id="velocity"></dd><dt>Od punktu (0,0,0)</dt><dd id="distance"></dd></dl>
+<div class="row foot"><span>Metoda</span><b id="method"></b></div><button id="analyze">Analiza danych ↗</button></aside></div>
+<p id="renderer"></p><p id="guide">Przeciągnij, aby obracać widok. Użyj kółka lub przycisków + i − do zmiany powiększenia.</p><p id="info"></p></section>
+<section hidden id="list"><div class="heading"><h1 id="listTitle"></h1><input id="query" type="search" placeholder="Szukaj…" aria-label="Szukaj"></div><div id="cards"></div></section>
+</main>
+<dialog><form><h2></h2><div id="fields"></div><p role="alert"></p><div class="actions"><button type="button" id="cancel">Anuluj</button><button class="primary" id="confirm">Zatwierdź</button></div></form></dialog>
+<dialog id="editor" aria-labelledby="editTitle">
+<form id="editForm">
+<div class="row"><h2 id="editTitle">Edytor układu</h2><button type="button" id="cancelEdit">Anuluj</button></div>
+<p id="source"></p>
+<label>Nazwa eksperymentu<input id="draftTitle" required maxlength="120"></label>
+<div class="editLayout">
+<div class="catalog">
+<div class="row"><small id="total">CIAŁA</small><button type="button" id="addBody">+ Dodaj</button></div>
+<div id="bodyList"></div>
+</div>
+<div id="bodyFields">
+<div class="pair"><label>Nazwa ciała<input id="bodyName" maxlength="100" required></label>
+<label>Rodzaj<select id="typeBody"></select></label></div>
+<div class="physical"><label>Masa [kg]<input type="number" step="any" id="editMass" required></label>
+<label>Promień [km]<input type="number" step="any" id="editRadius" required></label>
+<label>Kolor<input type="color" id="bodyColor"></label></div>
+<div id="vectors"></div>
+<div id="calculator"><label>Ciało centralne<select id="central"></select></label>
+<div class="row"><button type="button" id="circular">Orbita kołowa</button><button type="button" id="escape">Prędkość ucieczki</button></div>
+<p id="calcNote">Oblicz prędkość styczną względem wybranego ciała.</p></div>
+<div class="row"><button type="button" id="half">Zmniejsz masę o 50%</button><button type="button" id="removeBody">Usuń ciało</button></div>
+</div>
+<div id="emptyDraft"><h3>Dodaj pierwsze ciało</h3><p>Zacznij od gwiazdy, a następnie dodaj planetę i oblicz jej prędkość orbitalną.</p></div>
+</div>
+<div class="runFields">
+<label>Metoda<select id="integrator"><option value="velocity_verlet">Velocity Verlet</option><option value="euler">Euler</option></select></label>
+<label>Kolizje<select id="collision"><option value="point">Masy punktowe</option><option value="merge">Połącz ciała</option><option value="stop">Zatrzymaj przy kontakcie</option></select></label>
+<label>Krok [s]<input id="delta" type="number" step="any" required></label>
+<label>Liczba kroków<input id="steps" type="number" min="1" max="60000" required></label>
+</div>
+<p id="duration"></p><p id="editError" role="alert"></p>
+<div class="row"><button type="button" id="undoBody" disabled>Cofnij usunięcie</button><button id="compute" class="primary">Przelicz układ</button></div>
+</form>
+</dialog>
+<dialog id="analysis" aria-labelledby="analysisTitle">
+<div class="row"><small>LABORATORIUM ORBITALNE</small><button id="closeAnalysis">Zamknij</button></div>
+<h2 id="analysisTitle">Analiza danych</h2>
+<div class="filters">
+<label>Wielkość<select id="metric"><option value="distance">Odległość [km]</option><option value="speed">Prędkość [km/s]</option><option value="energy">Energia układu [J]</option><option value="drift">Zmiana energii [%]</option></select></label>
+<label>Obiekt<select id="targetBody"></select></label>
+<label>Względem<select id="otherBody"></select></label>
+</div>
+<div class="readings"><div>Minimum<b id="low"></b></div><div>Wybrana chwila<b id="reading"></b></div><div>Maksimum<b id="high"></b></div></div>
+<canvas id="plot" aria-label="Wykres w czasie. Użyj suwaka poniżej, aby odczytać wartości."></canvas>
+<input id="cursor" type="range" min="0" aria-label="Klatka na wykresie">
+<output id="sampleTime"></output>
+<p id="explain"></p>
+<div class="row"><button id="csv">Pobierz CSV</button><button class="primary" id="jump">Pokaż w symulatorze</button></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script></html>

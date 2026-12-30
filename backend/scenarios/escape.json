@@ -1,0 +1,42 @@
+{
+  "title": "Prędkość ucieczki",
+  "description": "Sonda startuje z prędkością ucieczki względem Ziemi. Tor jest bliski paraboli.",
+  "dt": 28.8,
+  "steps": 3000,
+  "bodies": [
+    {
+      "name": "Ziemia",
+      "mass": 5.9722e+24,
+      "radius": 6371000,
+      "position": [
+        0.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        0.0,
+        0
+      ],
+      "kind": "planet",
+      "color": "#38BDF8"
+    },
+    {
+      "name": "Sonda",
+      "mass": 500,
+      "radius": 2,
+      "position": [
+        7000000.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        10671.759054358645,
+        0
+      ],
+      "kind": "custom",
+      "color": "#F472B6"
+    }
+  ]
+}

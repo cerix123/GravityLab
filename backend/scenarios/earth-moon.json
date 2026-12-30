@@ -1,0 +1,42 @@
+{
+  "title": "Ziemia i Księżyc",
+  "description": "Oba ciała krążą wokół wspólnego środka masy.",
+  "dt": 806.4,
+  "steps": 3000,
+  "bodies": [
+    {
+      "name": "Ziemia",
+      "mass": 5.9722e+24,
+      "radius": 6371000,
+      "position": [
+        -4668280.176392165,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        -12.442427805698172,
+        0
+      ],
+      "kind": "planet",
+      "color": "#38BDF8"
+    },
+    {
+      "name": "Księżyc",
+      "mass": 7.342e+22,
+      "radius": 1737400,
+      "position": [
+        379731719.82360786,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        1012.1038864231904,
+        0
+      ],
+      "kind": "moon",
+      "color": "#CBD5E1"
+    }
+  ]
+}

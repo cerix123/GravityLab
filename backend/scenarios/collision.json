@@ -1,0 +1,43 @@
+{
+  "title": "Zderzenie planet",
+  "description": "Po kontakcie ciała łączą się z zachowaniem pędu.",
+  "dt": 10.0,
+  "steps": 600,
+  "bodies": [
+    {
+      "name": "A",
+      "mass": 6e+24,
+      "radius": 6400000.0,
+      "position": [
+        -18000000.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        2000.0,
+        0.0,
+        0
+      ],
+      "kind": "planet",
+      "color": "#38BDF8"
+    },
+    {
+      "name": "B",
+      "mass": 3e+24,
+      "radius": 5000000.0,
+      "position": [
+        18000000.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        -3000.0,
+        0.0,
+        0
+      ],
+      "kind": "planet",
+      "color": "#FFBF53"
+    }
+  ],
+  "mode": "merge"
+}

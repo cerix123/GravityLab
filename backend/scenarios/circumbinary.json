@@ -1,0 +1,59 @@
+{
+  "title": "Planeta dwóch słońc",
+  "description": "Prędkość planety oszacowano dla sumy mas gwiazd. Obserwuj odchylenia od okręgu.",
+  "dt": 29979.72,
+  "steps": 6000,
+  "bodies": [
+    {
+      "name": "A",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        -74798935350.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        -21061.27600646158,
+        0
+      ],
+      "kind": "star",
+      "color": "#FFBF53"
+    },
+    {
+      "name": "B",
+      "mass": 1.98847e+30,
+      "radius": 696340000,
+      "position": [
+        74798935350.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        21061.27600646158,
+        0
+      ],
+      "kind": "star",
+      "color": "#FF7885"
+    },
+    {
+      "name": "Planeta",
+      "mass": 5.9722e+24,
+      "radius": 6371000,
+      "position": [
+        598391482800.0,
+        0.0,
+        0
+      ],
+      "velocity": [
+        0.0,
+        21061.27600646158,
+        0
+      ],
+      "kind": "planet",
+      "color": "#38BDF8"
+    }
+  ]
+}

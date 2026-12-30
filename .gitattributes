@@ -1,0 +1,16 @@
+# Python backend
+*.py linguist-language=Python linguist-detectable=true
+
+# JavaScript frontend
+*.js linguist-language=JavaScript linguist-detectable=true
+*.mjs linguist-language=JavaScript linguist-detectable=true
+
+# Web interface
+*.html linguist-language=HTML linguist-detectable=true
+*.css linguist-language=CSS linguist-detectable=true
+
+# Documentation
+*.md linguist-documentation=true
+
+# Generated files
+frontend/generated/** linguist-generated=true
